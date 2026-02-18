@@ -1,0 +1,30 @@
+{
+  "name": "task-2-batch11",
+  "type": "module",
+  "scripts": {
+    "predev": "pnpm db:generate",
+    "dev": "tsx watch src/index.ts",
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "db:migrate": "pnpm prisma migrate dev",
+    "db:generate": "pnpm prisma generate"
+  },
+  "dependencies": {
+    "@hono/node-server": "^1.19.9",
+    "@hono/zod-validator": "^0.7.6",
+    "@libsql/client": "^0.17.0",
+    "@prisma/adapter-libsql": "^7.4.0",
+    "@prisma/client": "^7.4.0",
+    "bcrypt": "^6.0.0",
+    "dotenv": "^17.3.1",
+    "hono": "^4.11.9",
+    "prisma": "^7.4.0",
+    "zod": "^4.3.6"
+  },
+  "devDependencies": {
+    "@types/bcrypt": "^6.0.0",
+    "@types/node": "^20.11.17",
+    "tsx": "^4.7.1",
+    "typescript": "^5.8.3"
+  }
+}
